@@ -66,7 +66,7 @@ without exposing any sensitive information.
 - **Premium customers** (~10%) drive disproportionate revenue
 - **Bronze-tier aged 18-25** have the highest churn rate (~25%)
 - **Mobile App** channel shows the strongest retention rate
-- **Sfax and Gabes** show high spending per customer — growth opportunity
+- **Sfax and Gabes** show high spending per customer , growth opportunity
 
 ---
 
@@ -79,7 +79,7 @@ without exposing any sensitive information.
 - Spending tier distribution
 - Loyalty tier + satisfaction score analysis
 - Segmentation heatmap (age group × spending tier)
-- Churn rate by loyalty tier, age group and channel
+- Churn rate by loyalty tier , age group and channel
 - Monthly registration trend line
 - Spending by loyalty tier × category heatmap
 - Correlation matrix
